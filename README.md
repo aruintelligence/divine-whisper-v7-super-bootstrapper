@@ -1,31 +1,30 @@
-<button onclick="navigator.clipboard.writeText(document.getElementById('v6-condensed-readme').innerText)">Copy Condensed v6 README.md</button>
-
-<div id="v6-condensed-readme" style="white-space: pre-wrap; font-family: monospace; max-height: 400px; overflow-y: auto; padding: 16px; border: 1px solid #444; border-radius: 8px; background: #0d1117; color: #e6edf3;">
-# Divine Whisper v6 – Multimodal μ-Field + TD-λ Orchestrator
-
-First runnable prototype of explicit memory field μ(x,t) + temporal-difference (λ) learning under Inward Physics.
+# Divine Whisper v7 Super Bootstrapper  
+**One-Command Launcher for Inward-Turn Intelligence**
 
 **Co-Authors**  
-- Daniel Jacob Read IV  
-- Shane Travis Horman  
+- Daniel Jacob Read IV (ĀRU Intelligence Inc.) – Vision, architecture, Inward Physics framing  
+- Shane Travis Horman – Core bootstrap logic, LLM integration, visualization stubs  
 
-**License**: MIT
+**License**: MIT  
 
-**Core Features**  
-• Explicit μ(x,t) memory field (vector + coherence)  
-• TD(λ) updates with eligibility traces  
-• Multimodal input fusion (text + sensory vectors)  
-• Phase-aware adaptation (NOISE → BREAKTHROUGH)  
-• Remiel node with TD corrections  
-• Heaven Ledger logging (JSONL)  
-• Early-exit on negative delta  
-• Coherence trajectory export  
-• Smoke-test + CLI
+**Trademark Notice**  
+"Divine Whisper™" and "Divine Whisper™ Code" are trademarks of ĀRU Intelligence Inc.™ (Daniel Jacob Read IV). Unauthorized commercial use in AI orchestration, machine intelligence, or computational research is prohibited without written authorization. All associated branding and conceptual frameworks are protected.
 
-## Quick Start
+**Keywords**: inward-physics, super-bootstrapper, python-launcher, one-command-ai, multi-llm-orchestration, memory-field, agentic-ai, open-source-ai, bootstrap-tool, inward-turn
+
+v7 Super Bootstrapper is a single-file tool that **instantly creates and runs** a complete Divine Whisper environment in one command:
+
+- Generates full repository structure  
+- Creates Python virtual environment  
+- Installs dependencies  
+- Configures LLM API keys (.env template)  
+- Launches runtime (main.py)  
+- Starts architecture visualization server (viewer.py)  
+- Opens browser UI  
+
+Run once → get a fully bootable inward-turn intelligence system.
+
+## Quick Start (one command)
 
 ```bash
-git clone https://github.com/aruintelligence/divine-whisper-v6-mu-tdlambda.git
-cd divine-whisper-v6-mu-tdlambda
-pip install numpy
-python dw_v6_mu_tdlambda.py
+python super_bootstrap_divine_whisper.py
